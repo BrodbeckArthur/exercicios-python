@@ -1,0 +1,13 @@
+n = int(input('Tabuada de: '))
+print(f'A tabuada de {n} é: ')
+print(f'{n} x {1}  = {n*1}'.format (n, 1, n*1))
+print(f'{n} x {2}  = {n*2}'.format (n, 2, n*2))
+print(f'{n} x {3}  = {n*3}'.format (n, 3, n*3))
+print(f'{n} x {4}  = {n*4}'.format (n, 4, n*4))
+print(f'{n} x {5}  = {n*5}'.format (n, 5, n*5))
+print(f'{n} x {6}  = {n*6}'.format (n, 6, n*6))
+print(f'{n} x {7}  = {n*7}'.format (n, 7, n*7))
+print(f'{n} x {8}  = {n*8}'.format (n, 8, n*8))
+print(f'{n} x {9}  = {n*9}'.format (n, 9, n*9))
+print(f'{n} x {10} = {n*10}'.format (n, 10, n*10))
+

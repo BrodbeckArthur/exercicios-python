@@ -1,0 +1,7 @@
+a = str(input('Digite algo: '))
+print('is alnum? ', a.isalnum())
+print('is alpha? ',a.isalpha())
+print('is numeric? ',a.isnumeric())
+print('is slower? ',a.islower())
+print('is space? ',a.isspace())
+print(type(a))

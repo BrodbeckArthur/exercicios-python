@@ -1,0 +1,6 @@
+nomecom = str(input('What is your full name? ')).strip()
+print(nomecom.upper())
+print(nomecom.lower())
+print(f'Seu nome ao todo tem {len(nomecom) - nomecom.count(' ')}')
+separa = nomecom.split()
+print(f'Seu primeiro nome é {separa[0]} e ele tem {len(separa[0])} letras')
